@@ -217,17 +217,21 @@ Main activities:
 - Matplotlib
 
 
-## Tools and Technologies
-
-- **Python:** Data Cleaning, EDA and Statistical Testing.
-- **SQL:** Data Querying and Analysis.
-- **Power BI:** Interactive Dashboard.
-- **Pandas & NumPy:** Data Manipulation.
-- **SciPy:** Statistical Testing.
-- **Matplotlib:** Data Visualization.
-- **Google:** Run Sql queries run
 
 
 ## Power BI Dashboard
 
 The Power BI dashboard provides an interactive view of the A/B Testing analysis. It helps compare the performance of the existing website design (Control) and the new website design (Variant).
+
+
+
+## Tools and Technologies
+
+* Python (Data Cleaning, EDA and Statistical Testing)
+* SQL (SQLite)
+* Power BI
+* Excel
+* Pandas & NumPy
+* SciPy
+* Matplotlib
+* Google Colab (to run SQL queries)
