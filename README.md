@@ -10,8 +10,9 @@ Python, SQL, Excel, and Power BI are used for data cleaning, analysis, statistic
 
 ## Dataset
 
-📂 [Download Dataset](data/Dataset.csv)
+> The dataset is synthetic (sample data generated for this project). It is not real company data.
 
+- [Dataset]("C:\Users\sonuu\Downloads\AB_Test_Dataset.xlsx")
 
 
 ## Project Structure
