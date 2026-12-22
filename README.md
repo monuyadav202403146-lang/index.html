@@ -8,6 +8,11 @@ The project focuses on conversion rate, total revenue, revenue per visitor, cust
 
 Python, SQL, Excel, and Power BI are used for data cleaning, analysis, statistical testing, and dashboard creation.
 
+## Dataset
+
+📂 [Download Dataset](data/Dataset.csv)
+
+
 
 ## Project Structure
 
