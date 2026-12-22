@@ -231,7 +231,9 @@ The Power BI dashboard provides an interactive view of the A/B Testing analysis.
 
 
 
+
 ## Tools and Technologies
+![A/B Test Dashboard](dashboard_all_pages.gif)
 
 * Python (Data Cleaning, EDA and Statistical Testing)
 * SQL (SQLite)
