@@ -222,12 +222,12 @@ Main activities:
 - SciPy
 - Matplotlib
 
-
-
-
 ## Power BI Dashboard
 
 The Power BI dashboard provides an interactive view of the A/B Testing analysis. It helps compare the performance of the existing website design (Control) and the new website design (Variant).
+
+<img width="1200" height="720" alt="dashboard_all_pages" src="https://github.com/user-attachments/assets/5b4e260f-6353-44e5-86da-3bba77ca42d6" />
+
 
 
 
