@@ -74,12 +74,11 @@ Main activities:
 
 - **Python:** Data Cleaning, EDA and Statistical Testing.
 - **SQL:** Data Querying and Analysis.
-- **Excel:** Data Analysis.
 - **Power BI:** Interactive Dashboard.
 - **Pandas & NumPy:** Data Manipulation.
 - **SciPy:** Statistical Testing.
 - **Matplotlib:** Data Visualization.
-- **SQLite:** SQL Query Execution.
+- **Google:** Run Sql queries run
 
 
 ## Power BI Dashboard
