@@ -226,14 +226,19 @@ Main activities:
 
 The Power BI dashboard provides an interactive view of the A/B Testing analysis. It helps compare the performance of the existing website design (Control) and the new website design (Variant).
 
-<img width="1200" height="720" alt="dashboard_all_pages" src="https://github.com/user-attachments/assets/5b4e260f-6353-44e5-86da-3bba77ca42d6" />
+<img width="1200" height="720" alt="dashboard_all_pages (1)" src="https://github.com/user-attachments/assets/cc8b06c0-7ff3-4a65-933d-9ab03437dac0" />
+
+<img width="1200" height="720" alt="page2_statistical_analysis" src="https://github.com/user-attachments/assets/211dfa93-fde9-4b27-a663-bddf45401091" />
+
+<img width="1200" height="720" alt="page3_segments" src="https://github.com/user-attachments/assets/42281e0d-2526-4824-aebb-fac07e76774a" />
+
+<img width="1200" height="720" alt="page3_statistical_tests" src="https://github.com/user-attachments/assets/c3ee3f85-3e1b-4e20-9412-21981d2f7ac7" />
 
 
 
 
 
 ## Tools and Technologies
-![A/B Test Dashboard](dashboard_all_pages.gif)
 
 * Python (Data Cleaning, EDA and Statistical Testing)
 * SQL (SQLite)
